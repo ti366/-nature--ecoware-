@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ti366.github.io/-nature--ecoware-/sitemap.xml
