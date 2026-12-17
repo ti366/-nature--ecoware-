@@ -159,6 +159,10 @@ a { color: inherit; text-decoration: none; }
 .catalog-link { display: flex; align-items: center; gap: 14px; margin-top: 22px; max-width: 360px; }
 .catalog-link img { width: 92px; height: 54px; object-fit: cover; border: 1px solid var(--line); }
 .catalog-link span { font-weight: 700; border-bottom: 1px solid var(--ink); padding-bottom: 4px; }
+.website-qr { display: flex; align-items: center; gap: 16px; margin-top: 22px; max-width: 360px; }
+.website-qr img { width: 108px; height: 108px; object-fit: contain; background: var(--white); border: 1px solid var(--line); padding: 5px; }
+.website-qr span { display: flex; flex-direction: column; line-height: 1.45; color: #69758a; }
+.website-qr strong { color: var(--ink); font-size: 16px; margin-bottom: 3px; }
 .quote-form { background: var(--white); padding: 38px; display: grid; gap: 16px; }
 .quote-form label { display: grid; gap: 8px; }
 .quote-form label span { font-size: 13px; font-weight: 700; }
