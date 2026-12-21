@@ -9,6 +9,28 @@
   <meta name="robots" content="index, follow">
   <meta name="google-site-verification" content="7oCRDM9t-3Kd9bLDicZLM5FN56fwOoLcofi5FRz4D7k">
   <link rel="canonical" href="https://ti366.github.io/-nature--ecoware-/">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-80VP6LPJZZ"></script>
+    <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){window.dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-80VP6LPJZZ');
+
+          document.addEventListener('click', (event) => {
+                  if (!(event.target instanceof Element)) return;
+                          const link = event.target.closest('a[href]');
+                  if (!link) return;
+
+                          const url = new URL(link.href);
+                  if ((url.protocol !== 'https:' && url.protocol !== 'http:') || url.origin === window.location.origin) return;
+
+                          gtag('event', 'outbound_click', {
+                                    link_url: url.href,
+                                    link_domain: url.hostname,
+                                    link_text: (link.innerText || link.getAttribute('aria-label') || '').trim()
+                          });
+          });
+    </script>
   <meta property="og:title" content="Natura Ecoware | Disposable Products &amp; Custom Packaging">
   <meta property="og:description" content="Custom disposable products and packaging from Natura Ecoware, including paper cups, bakery boxes, tissue paper and wooden cutlery.">
   <meta property="og:type" content="website">
