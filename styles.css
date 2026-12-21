@@ -185,7 +185,7 @@ footer { background: var(--ink); color: var(--white); padding: 38px 0; }
   .nav-cta { width: auto; }
   .hero-grid { grid-template-columns: 52% 48%; }
   .hero-visual:before { width: 410px; height: 410px; right: -120px; }
-  .cup-wrap { width: 350px; height: 470px; }
+  .cup-wrap { width: 350px; height: auto; aspect-ratio: 855 / 585; }
   .product-grid { grid-template-columns: repeat(2,1fr); }
   .contact-grid { grid-template-columns: 1fr 460px; }
 }
