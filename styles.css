@@ -110,6 +110,8 @@ a { color: inherit; text-decoration: none; }
 .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .product-card { min-height: 420px; background: #edf0e8; position: relative; overflow: hidden; }
 .product-card.featured { background: #e8ede0; }
+.product-image-link { display: block; cursor: zoom-in; }
+.product-image-link:focus-visible { outline: 3px solid var(--teal); outline-offset: -3px; }
 .product-card img { width: 100%; height: 340px; object-fit: contain; background: inherit; }
 .product-card:hover img { transform: none; }
 .product-info { height: 80px; background: var(--white); display: grid; grid-template-columns: 44px 1fr 44px; align-items: center; padding: 0 18px 0 22px; border: 1px solid #edf0ea; }
